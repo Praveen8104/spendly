@@ -1,5 +1,18 @@
 # Spendly — project guide for Claude
 
+> **⚠️ READ THIS FIRST — this is a CONTINUATION of an existing, shipping app,
+> not a new project.** It was built over a long prior Claude session on another
+> machine (Linux), then moved here. Before doing anything, read these to restore
+> full context:
+> 1. **`docs/claude-memory/spendly-v2-project.md`** — the complete accumulated
+>    project memory (architecture, every feature, decisions, gotchas). Most important.
+> 2. **`docs/HANDOFF.md`** — what's built + how to build/release/update.
+> 3. This file (rest of it) — quick orientation + conventions.
+>
+> The full prior conversation is in `conversation/transcript.md` (reference only —
+> don't ingest it wholesale; the two files above are the efficient path).
+> Then continue with whatever the user asks. Do NOT re-architect or "start fresh".
+
 Spendly is a premium, glassmorphic-dark **expense tracker + bill-splitter (UPI)**
 for Android, built in Flutter. Offline-first (Isar), with optional Firebase
 cloud sync. Distributed to a small group of friends **outside the Play Store**
