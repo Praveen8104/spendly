@@ -46,3 +46,6 @@ app.*.map.json
 
 # Firebase config (API keys) — keep out of git everywhere; travels via folder copy
 google-services.json
+
+# Claude conversation transcripts — kept local (large + contain secrets in text)
+conversation/
